@@ -1,0 +1,24 @@
+{
+  "name": "care-mangalam",
+  "version": "1.0.0",
+  "description": "Fixora - Student Grievance Redressal System powered by PostgreSQL and AI classification",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "migrate": "node migrateMongoToPg.js",
+    "seed": "node init/seedPg.js",
+    "test": "node test/verify_pg.js && node test/verify_models.js && node test/verify_routes.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "mongodb": "^6.10.0",
+    "pg": "^8.23.1",
+    "pg-mem": "^3.0.14"
+  },
+  "devDependencies": {}
+}
