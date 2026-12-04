@@ -101,3 +101,6 @@ npm start
 - **Workflow Status Transitions**: `Pending` -> `Assign` -> `Resolved`.
 - **Manual Priority & Department Override**: Allows admins to adjust priorities and assigned authorities directly from the dashboard.
 - **AI Re-Classification**: Admin button triggers NLP re-classification and updates PostgreSQL records seamlessly.
+
+
+$$Deployed Link: $$
